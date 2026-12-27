@@ -1,0 +1,49 @@
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(Be400.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(Be500.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(Be600.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(Be700.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Phudu';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(Phudu600.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Phudu';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(Phudu700.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Phudu';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(Phudu800.woff2) format('woff2');
+}
